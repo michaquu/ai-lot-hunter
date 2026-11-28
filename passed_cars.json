@@ -1,5 +1,28 @@
 [
   {
+    "id": "iaai_47195647",
+    "found_at": "2026-11-28 16:35 UTC",
+    "source": "IAAI",
+    "lot_id": "47195647",
+    "vin": "2C3CDZKG9NH******",
+    "title": "2022 DODGE CHALLENGER GT AWD",
+    "color": "Pitch Black",
+    "color_approved": true,
+    "is_modified": false,
+    "modifications": "Brak (seria)",
+    "damage_assessment": "The vehicle is painted Pitch Black (approved color), features intact airbags, and shows only very minor scuffing/damage to the front lower bumper grille area. This is a clean, highly repairable salvage project with no structural or frame damage.",
+    "url": "https://www.iaai.com/VehicleDetail/47195647~US",
+    "price_check_url": "https://bid.cars/pl/lot/0-47195647",
+    "image_urls": [
+      "https://vis.iaai.com/resizer?imageKeys=47195647~SID~I1&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47195647~SID~I2&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47195647~SID~I3&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47195647~SID~I4&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47195647~SID~I5&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47195647~SID~I6&width=800&height=600"
+    ]
+  },
+  {
     "id": "iaai_47209886",
     "found_at": "2026-11-26 18:04 UTC",
     "source": "IAAI",
