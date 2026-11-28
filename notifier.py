@@ -1,9 +1,16 @@
+import json
 import logging
-from typing import Optional
+from typing import Dict, List, Optional
 import requests
 
 from analyzer import VisionAnalysisResult
-from config import TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID
+from config import (
+    FIREBASE_API_KEY,
+    FIREBASE_PROJECT_ID,
+    TELEGRAM_BOT_TOKEN,
+    TELEGRAM_CHAT_ID,
+    get_rtdb_urls,
+)
 from scraper import VehicleListing
 
 logger = logging.getLogger(__name__)
@@ -107,6 +114,117 @@ def send_telegram_alert(listing: VehicleListing, analysis: VisionAnalysisResult)
         return False
 
 
+def send_web_push_alert(listing: VehicleListing, analysis: VisionAnalysisResult) -> int:
+    """
+    Send true Background Web Push (VAPID) notifications to all subscribed PWA devices
+    stored in Firebase so phones/desktops receive alerts even when the app is closed.
+    """
+    if not FIREBASE_PROJECT_ID:
+        return 0
+
+    try:
+        from pywebpush import webpush, WebPushException
+    except ImportError:
+        logger.debug("[WebPush] pywebpush not installed, skipping background push.")
+        return 0
+
+    vapid_private_key: Optional[str] = None
+    subscriptions: List[Dict] = []
+
+    # 1. Fetch VAPID key and subscriptions from Firebase Realtime Database
+    for rtdb_base in get_rtdb_urls():
+        try:
+            v_res = requests.get(f"{rtdb_base}/web_push/vapid.json", timeout=6)
+            if v_res.ok:
+                v_data = v_res.json()
+                if isinstance(v_data, dict) and v_data.get("privateKey"):
+                    vapid_private_key = v_data["privateKey"]
+
+            s_res = requests.get(f"{rtdb_base}/web_push/subscriptions.json", timeout=6)
+            if s_res.ok:
+                s_data = s_res.json()
+                if isinstance(s_data, dict):
+                    for val in s_data.values():
+                        if isinstance(val, dict) and isinstance(val.get("subscription"), dict):
+                            subscriptions.append(val["subscription"])
+            if vapid_private_key or subscriptions:
+                break
+        except Exception:
+            pass
+
+    # 2. Also check Firestore fallback (`settings/web_push` & `push_subscriptions`)
+    key_param = f"?key={FIREBASE_API_KEY}" if FIREBASE_API_KEY else ""
+    fs_base = f"https://firestore.googleapis.com/v1/projects/{FIREBASE_PROJECT_ID}/databases/(default)/documents"
+    if not vapid_private_key:
+        try:
+            r = requests.get(f"{fs_base}/settings/web_push{key_param}", timeout=6)
+            if r.ok:
+                fields = r.json().get("fields", {})
+                vapid_private_key = fields.get("privateKey", {}).get("stringValue")
+        except Exception:
+            pass
+
+    if not subscriptions:
+        try:
+            r = requests.get(f"{fs_base}/push_subscriptions{key_param}", timeout=6)
+            if r.ok:
+                for doc_item in r.json().get("documents", []):
+                    sub_str = doc_item.get("fields", {}).get("subscription_json", {}).get("stringValue")
+                    if sub_str:
+                        subscriptions.append(json.loads(sub_str))
+        except Exception:
+            pass
+
+    if not vapid_private_key or not subscriptions:
+        logger.debug("[WebPush] Brak zarejestrowanych urządzeń Web Push w Firebase.")
+        return 0
+
+    bidcars_prefix = "0" if listing.source.lower() == "iaai" else "1"
+    bidcars_url = f"https://bid.cars/pl/lot/{bidcars_prefix}-{listing.lot_id}"
+    mods_suffix = f" • 🔥 {analysis.modifications_detected}" if analysis.is_modified else ""
+    payload = json.dumps(
+        {
+            "title": f"🚨 Nowe auto (PASS): {listing.title}",
+            "body": f"{listing.source} #{listing.lot_id} • {analysis.identified_color}{mods_suffix}",
+            "url": f"https://{FIREBASE_PROJECT_ID}.web.app",
+            "bidCarsUrl": bidcars_url,
+            "image": listing.image_urls[0] if listing.image_urls else "",
+            "tag": f"car-{listing.source.lower()}_{listing.lot_id}",
+        },
+        ensure_ascii=False,
+    )
+
+    sent_count = 0
+    seen_endpoints = set()
+    for sub in subscriptions:
+        endpoint = sub.get("endpoint")
+        if not endpoint or endpoint in seen_endpoints:
+            continue
+        seen_endpoints.add(endpoint)
+        try:
+            webpush(
+                subscription_info=sub,
+                data=payload,
+                vapid_private_key=vapid_private_key,
+                vapid_claims={"sub": f"mailto:alerts@{FIREBASE_PROJECT_ID}.web.app"},
+                timeout=10,
+            )
+            sent_count += 1
+        except WebPushException as exc:
+            logger.debug("[WebPush] Urządzenie odrzuciło push (%s): %s", endpoint[:40], exc)
+        except Exception as exc:
+            logger.debug("[WebPush] Błąd wysyłki Web Push: %s", exc)
+
+    if sent_count > 0:
+        logger.info(
+            "📲 [WebPush] Wysłano powiadomienie w tle na %d urządzenie(a) dla %s #%s",
+            sent_count,
+            listing.source,
+            listing.lot_id,
+        )
+    return sent_count
+
+
 def notify_result(listing: VehicleListing, analysis: VisionAnalysisResult) -> None:
     """
     Log live evaluation result immediately (for GitHub Actions real-time logs)
@@ -151,6 +269,7 @@ def notify_result(listing: VehicleListing, analysis: VisionAnalysisResult) -> No
             flush=True,
         )
         send_telegram_alert(listing, analysis)
+        send_web_push_alert(listing, analysis)
     else:
         logger.info(
             "❌ ODRZUCONO (REJECT) | %s #%s (VIN: %s, %s) | Kolor: %s (OK=%s) | Tuning: %s | Poduszki: %s | Belka/Dzwon: %s | Powód: %s",

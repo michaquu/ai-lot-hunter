@@ -34,6 +34,7 @@ import {
   setUserId,
   getNotifiedCarIds,
   saveNotifiedCarIds,
+  subscribeToBackgroundWebPush,
 } from "./firebase";
 
 type ActiveTab = "swipe" | "liked" | "archived" | "settings";
@@ -178,6 +179,10 @@ export default function App() {
   useEffect(() => {
     refreshData();
 
+    if (typeof Notification !== "undefined" && Notification.permission === "granted") {
+      subscribeToBackgroundWebPush().catch(() => {});
+    }
+
     // Register Periodic Background Sync if browser supports it
     navigator.serviceWorker?.ready
       .then((reg) => {
@@ -290,13 +295,16 @@ export default function App() {
     const perm = await Notification.requestPermission();
     setNotifEnabled(perm === "granted");
     if (perm === "granted") {
+      const pushRegistered = await subscribeToBackgroundWebPush();
       const sampleCar: CarListing = cars[0] || {
         id: "test",
         found_at: "Teraz",
         source: "Copart",
         lot_id: "TEST",
         vin: "-",
-        title: "Powiadomienia o nowych autach są włączone!",
+        title: pushRegistered
+          ? "Powiadomienia w tle (Web Push) są aktywne!"
+          : "Powiadomienia o nowych autach są włączone!",
         color: "Pitch Black",
         color_approved: true,
         is_modified: false,

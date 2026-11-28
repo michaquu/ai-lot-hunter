@@ -667,3 +667,185 @@ export function generateIaaiUrl(cfg: SearchFilterConfig): string {
   const q = encodeURIComponent(`${cfg.make.trim()} ${cfg.model.trim()}`);
   return `https://www.iaai.com/Search?keyword=${q}`;
 }
+
+
+function base64UrlToUint8Array(base64Url: string): Uint8Array {
+  const padding = "=".repeat((4 - (base64Url.length % 4)) % 4);
+  const base64 = (base64Url + padding).replace(/-/g, "+").replace(/_/g, "/");
+  const rawData = window.atob(base64);
+  const outputArray = new Uint8Array(rawData.length);
+  for (let i = 0; i < rawData.length; ++i) {
+    outputArray[i] = rawData.charCodeAt(i);
+  }
+  return outputArray;
+}
+
+function uint8ArrayToBase64Url(bytes: Uint8Array): string {
+  let binary = "";
+  for (let i = 0; i < bytes.byteLength; i++) {
+    binary += String.fromCharCode(bytes[i]);
+  }
+  return window
+    .btoa(binary)
+    .replace(/\+/g, "-")
+    .replace(/\//g, "_")
+    .replace(/=+$/, "");
+}
+
+async function getOrCreateVapidKeys(): Promise<{ publicKey: string; privateKey: string } | null> {
+  const rtdbBase = await getRealtimeDbBaseUrl();
+  const db = getDb();
+
+  if (rtdbBase) {
+    try {
+      const res = await fetch(`${rtdbBase}/web_push/vapid.json`);
+      if (res.ok) {
+        const data = await res.json();
+        if (data && data.publicKey && data.privateKey) {
+          return { publicKey: data.publicKey, privateKey: data.privateKey };
+        }
+      }
+    } catch {
+      // ignore
+    }
+  }
+
+  if (db) {
+    try {
+      const snap = await getDoc(doc(db, "settings", "web_push"));
+      if (snap.exists()) {
+        const data = snap.data();
+        if (data.publicKey && data.privateKey) {
+          return { publicKey: data.publicKey, privateKey: data.privateKey };
+        }
+      }
+    } catch {
+      // ignore
+    }
+  }
+
+  try {
+    const keyPair = await window.crypto.subtle.generateKey(
+      { name: "ECDSA", namedCurve: "P-256" },
+      true,
+      ["sign", "verify"]
+    );
+    const jwk = await window.crypto.subtle.exportKey("jwk", keyPair.privateKey);
+    if (!jwk.x || !jwk.y || !jwk.d) return null;
+
+    const xBytes = base64UrlToUint8Array(jwk.x);
+    const yBytes = base64UrlToUint8Array(jwk.y);
+    const uncompressedPub = new Uint8Array(65);
+    uncompressedPub[0] = 0x04;
+    uncompressedPub.set(xBytes, 1);
+    uncompressedPub.set(yBytes, 33);
+
+    const publicKey = uint8ArrayToBase64Url(uncompressedPub);
+    const privateKey = jwk.d;
+
+    if (rtdbBase) {
+      try {
+        await fetch(`${rtdbBase}/web_push/vapid.json`, {
+          method: "PUT",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ publicKey, privateKey, created_at: new Date().toISOString() }),
+        });
+      } catch {
+        // ignore
+      }
+    }
+    if (db) {
+      try {
+        await setDoc(
+          doc(db, "settings", "web_push"),
+          { publicKey, privateKey, created_at: new Date().toISOString() },
+          { merge: true }
+        );
+      } catch {
+        // ignore
+      }
+    }
+    return { publicKey, privateKey };
+  } catch (err) {
+    console.warn("VAPID key generation error:", err);
+    return null;
+  }
+}
+
+export async function subscribeToBackgroundWebPush(): Promise<boolean> {
+  if (typeof window === "undefined" || !("serviceWorker" in navigator) || !("PushManager" in window)) {
+    return false;
+  }
+
+  try {
+    const reg = await navigator.serviceWorker.ready;
+    const vapid = await getOrCreateVapidKeys();
+    if (!vapid || !vapid.publicKey) return false;
+
+    let sub = await reg.pushManager.getSubscription();
+    const appServerKey = base64UrlToUint8Array(vapid.publicKey);
+
+    if (!sub) {
+      sub = await reg.pushManager.subscribe({
+        userVisibleOnly: true,
+        applicationServerKey: appServerKey.buffer as ArrayBuffer,
+      });
+    }
+
+    const subJson = sub.toJSON();
+    if (!subJson.endpoint || !subJson.keys) return false;
+
+    const userId = getUserId();
+    const subHash = btoa(subJson.endpoint).replace(/[^a-zA-Z0-9]/g, "").slice(-24);
+    const record = {
+      user_id: userId,
+      subscription: subJson,
+      user_agent: navigator.userAgent,
+      updated_at: new Date().toISOString(),
+    };
+
+    const rtdbBase = await getRealtimeDbBaseUrl();
+    if (rtdbBase) {
+      await Promise.all([
+        fetch(`${rtdbBase}/web_push/subscriptions/${subHash}.json`, {
+          method: "PUT",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(record),
+        }),
+        fetch(`${rtdbBase}/${userId}/push_subscription.json`, {
+          method: "PUT",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(record),
+        }),
+      ]);
+    }
+
+    const db = getDb();
+    if (db) {
+      await Promise.all([
+        setDoc(
+          doc(db, "push_subscriptions", subHash),
+          {
+            user_id: userId,
+            subscription_json: JSON.stringify(subJson),
+            updated_at: record.updated_at,
+          },
+          { merge: true }
+        ),
+        setDoc(
+          doc(db, "users", userId),
+          {
+            push_subscription_json: JSON.stringify(subJson),
+            updated_at: record.updated_at,
+          },
+          { merge: true }
+        ),
+      ]);
+    }
+
+    return true;
+  } catch (err) {
+    console.warn("Web Push subscription error:", err);
+    return false;
+  }
+}

@@ -21,7 +21,7 @@ from config import (
     get_rtdb_urls,
 )
 import requests
-from notifier import notify_result, send_telegram_alert
+from notifier import notify_result, send_telegram_alert, send_web_push_alert
 from scraper import AuctionScraper, VehicleListing
 
 logging.basicConfig(
@@ -323,6 +323,7 @@ async def run_pipeline() -> None:
         ]
         for listing, res in sample_cars:
             send_telegram_alert(listing, res)
+            send_web_push_alert(listing, res)
         return
 
     headless_mode = False if args.headful else args.headless

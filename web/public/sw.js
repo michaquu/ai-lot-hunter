@@ -9,6 +9,50 @@ self.addEventListener("activate", (event) => {
   event.waitUntil(self.clients.claim());
 });
 
+// True Background Web Push handler (works even when the PWA/browser is completely closed!)
+self.addEventListener("push", (event) => {
+  let payload = {
+    title: "🚨 Nowe auto (PASS) — AI Lot Hunter",
+    body: "GitHub Actions znalazł nowe auto spełniające kryteria!",
+    url: "/",
+    bidCarsUrl: "",
+    image: "",
+    tag: "lot-hunter-push",
+  };
+
+  if (event.data) {
+    try {
+      const parsed = event.data.json();
+      payload = { ...payload, ...parsed };
+    } catch {
+      payload.body = event.data.text() || payload.body;
+    }
+  }
+
+  const options = {
+    body: payload.body,
+    icon: "/icon.svg",
+    badge: "/icon.svg",
+    tag: payload.tag || `car-${Date.now()}`,
+    renotify: true,
+    vibrate: [200, 100, 200],
+    data: {
+      url: payload.url || "/",
+      bidCarsUrl: payload.bidCarsUrl || "",
+    },
+    actions: [
+      { action: "open", title: "Otwórz w aplikacji" },
+      ...(payload.bidCarsUrl ? [{ action: "bidcars", title: "Sprawdź w Bid.Cars" }] : []),
+    ],
+  };
+
+  if (payload.image) {
+    options.image = payload.image;
+  }
+
+  event.waitUntil(self.registration.showNotification(payload.title, options));
+});
+
 self.addEventListener("notificationclick", (event) => {
   event.notification.close();
   const data = event.notification.data || {};
