@@ -1,5 +1,28 @@
 [
   {
+    "id": "iaai_47231640",
+    "found_at": "2026-11-29 16:42 UTC",
+    "source": "IAAI",
+    "lot_id": "47231640",
+    "vin": "2C3CDZJG9PH******",
+    "title": "2023 DODGE CHALLENGER GT",
+    "color": "Smoke Show / Destroyer Gray",
+    "color_approved": true,
+    "is_modified": true,
+    "modifications": "Aftermarket dual exhaust with burnt titanium tips",
+    "damage_assessment": "The vehicle has passenger side rear quarter panel and door dent/damage, but the structure, suspension, and airbags are completely intact. This is a clean, highly desirable project car with approved color and aftermarket exhaust tips.",
+    "url": "https://www.iaai.com/VehicleDetail/47231640~US",
+    "price_check_url": "https://bid.cars/pl/lot/0-47231640",
+    "image_urls": [
+      "https://vis.iaai.com/resizer?imageKeys=47231640~SID~I1&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47231640~SID~I2&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47231640~SID~I3&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47231640~SID~I4&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47231640~SID~I5&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47231640~SID~I6&width=800&height=600"
+    ]
+  },
+  {
     "id": "iaai_47195647",
     "found_at": "2026-11-28 16:35 UTC",
     "source": "IAAI",
