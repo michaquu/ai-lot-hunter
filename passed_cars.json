@@ -1,5 +1,28 @@
 [
   {
+    "id": "copart_78784216",
+    "found_at": "2026-11-30 20:46 UTC",
+    "source": "Copart",
+    "lot_id": "78784216",
+    "vin": "2C3CDZAG4PH******",
+    "title": "2023 DODGE CHALLENGER SXT",
+    "color": "Pitch Black",
+    "color_approved": true,
+    "is_modified": false,
+    "modifications": "Brak (seria)",
+    "damage_assessment": "The vehicle has front-end damage with a bent hood and bumper cover impact, but the underlying structure and radiator support appear intact. No airbags are deployed, making this a standard repairable salvage project.",
+    "url": "https://www.copart.com/lot/78784216",
+    "price_check_url": "https://bid.cars/pl/lot/1-78784216",
+    "image_urls": [
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/4d789a351c894e0a8f952e78e5f58972_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/575ac2f406b3466cb4e9fdda28b8129b_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/bd61f9e0e96f4562b8e08cd3bd0f7add_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/72f284c545b24a6ea736ef937b1a4322_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/a9088941493b4594af0ed7185dc0a5ac_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1126/e3de5b2ff82a4c5bb98cc76fd6da6dab_ful.jpg"
+    ]
+  },
+  {
     "id": "iaai_47231640",
     "found_at": "2026-11-29 16:42 UTC",
     "source": "IAAI",
