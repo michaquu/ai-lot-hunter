@@ -1,5 +1,97 @@
 [
   {
+    "id": "iaai_47246406",
+    "found_at": "2026-12-03 09:46 UTC",
+    "source": "IAAI",
+    "lot_id": "47246406",
+    "vin": "2C3CDZAG9KH******",
+    "title": "2019 DODGE CHALLENGER SXT",
+    "color": "Pitch Black",
+    "color_approved": true,
+    "is_modified": false,
+    "modifications": "Brak (seria)",
+    "damage_assessment": "The vehicle has front-end damage with missing bumper components and a disassembled front fascia, but the underlying structure and radiator support appear intact. No airbags are deployed, and the black paint matches approved criteria.",
+    "url": "https://www.iaai.com/VehicleDetail/47246406~US",
+    "price_check_url": "https://bid.cars/pl/lot/0-47246406",
+    "image_urls": [
+      "https://vis.iaai.com/resizer?imageKeys=47246406~SID~I1&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47246406~SID~I2&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47246406~SID~I3&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47246406~SID~I4&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47246406~SID~I5&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47246406~SID~I6&width=800&height=600"
+    ]
+  },
+  {
+    "id": "iaai_47259089",
+    "found_at": "2026-12-03 09:46 UTC",
+    "source": "IAAI",
+    "lot_id": "47259089",
+    "vin": "2C3CDZJG8PH******",
+    "title": "2023 DODGE CHALLENGER GT",
+    "color": "Granite Gray",
+    "color_approved": true,
+    "is_modified": false,
+    "modifications": "Brak (seria)",
+    "damage_assessment": "The vehicle has rear-end and rear-quarter panel damage with the bumper cover removed, exposing the intact rear crash bar. Airbags are not deployed, making this a standard repairable salvage project.",
+    "url": "https://www.iaai.com/VehicleDetail/47259089~US",
+    "price_check_url": "https://bid.cars/pl/lot/0-47259089",
+    "image_urls": [
+      "https://vis.iaai.com/resizer?imageKeys=47259089~SID~I1&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47259089~SID~I2&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47259089~SID~I3&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47259089~SID~I4&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47259089~SID~I5&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47259089~SID~I6&width=800&height=600"
+    ]
+  },
+  {
+    "id": "copart_74364696",
+    "found_at": "2026-12-03 09:45 UTC",
+    "source": "Copart",
+    "lot_id": "74364696",
+    "vin": "2C3CDZJG4LH******",
+    "title": "2020 DODGE CHALLENGER GT",
+    "color": "Granite Gray",
+    "color_approved": true,
+    "is_modified": false,
+    "modifications": "Brak (seria)",
+    "damage_assessment": "The vehicle has front-end damage with the front bumper cover and fenders removed, exposing the standard crash bar and cooling pack intact. There is no major structural or engine crush, and airbags appear undeployed, making it a viable repairable project car.",
+    "url": "https://www.copart.com/lot/74364696",
+    "price_check_url": "https://bid.cars/pl/lot/1-74364696",
+    "image_urls": [
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1026/f128eb4c22e842dea25ca311d1ae598c_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1026/a0277bc056974284a9a168f25177f53c_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1026/5504456885ea440083ac6e2418333ca1_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1026/d3c6abd1e8aa411689fdf91a4c26bd3a_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1026/9bf8721315db40e5ba38cc4c3db135a2_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1026/09facc0ae9774a2ba9c87954beab9d9a_ful.jpg"
+    ]
+  },
+  {
+    "id": "copart_79017546",
+    "found_at": "2026-12-03 09:45 UTC",
+    "source": "Copart",
+    "lot_id": "79017546",
+    "vin": "2C3CDZKG1KH******",
+    "title": "2019 DODGE CHALLENGER GT",
+    "color": "Granite Gray",
+    "color_approved": true,
+    "is_modified": false,
+    "modifications": "Brak (seria)",
+    "damage_assessment": "The vehicle has front-end collision damage with a missing bumper cover and minor hood/fender misalignment, but airbags are intact and there is no severe structural frame or engine crush.",
+    "url": "https://www.copart.com/lot/79017546",
+    "price_check_url": "https://bid.cars/pl/lot/1-79017546",
+    "image_urls": [
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/f0a5f484aa5240d281991946469826ce_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/fc52f168a8bf4d99966eff3950739f56_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/a385dfc6149e41d4ad34c5bb42e809a1_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/78081fcabceb41bd9ba93ae834e17fd0_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/d3f3b9edba974652b41668b521bf73c0_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/d8b7123b843845bd8ec286ed1b6f0341_ful.jpg"
+    ]
+  },
+  {
     "id": "iaai_47201718",
     "found_at": "2026-12-02 05:21 UTC",
     "source": "IAAI",
