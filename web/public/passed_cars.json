@@ -1,5 +1,69 @@
 [
   {
+    "id": "iaai_47233475",
+    "found_at": "2026-12-04 16:41 UTC",
+    "source": "IAAI",
+    "lot_id": "47233475",
+    "vin": "2C3CDZAGXPH******",
+    "title": "2023 DODGE CHALLENGER SXT",
+    "color": "Red",
+    "color_approved": false,
+    "is_modified": true,
+    "modifications": "Aftermarket Mopar fender stripe graphics, custom front LED halo light rings",
+    "damage_assessment": "Front bumper cover and headlights removed exposing intact cooling and bumper core. Airbags intact, no severe structural frame damage observed.",
+    "url": "https://www.iaai.com/VehicleDetail/47233475~US",
+    "price_check_url": "https://bid.cars/pl/lot/0-47233475",
+    "image_urls": [
+      "https://vis.iaai.com/resizer?imageKeys=47233475~SID~I1&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47233475~SID~I2&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47233475~SID~I3&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47233475~SID~I4&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47233475~SID~I5&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47233475~SID~I6&width=800&height=600"
+    ]
+  },
+  {
+    "id": "iaai_47284193",
+    "found_at": "2026-12-04 16:41 UTC",
+    "source": "IAAI",
+    "lot_id": "47284193",
+    "vin": "2C3CDZAG9MH******",
+    "title": "2021 DODGE CHALLENGER SXT",
+    "color": "Hellraisin Purple",
+    "color_approved": true,
+    "is_modified": false,
+    "modifications": "Brak (seria)",
+    "damage_assessment": "Vehicle has standard front-end cosmetic and bolt-on damage (missing bumper cover and loose headlight housing). Airbags are intact and frame/engine structure is unharmed.",
+    "url": "https://www.iaai.com/VehicleDetail/47284193~US",
+    "price_check_url": "https://bid.cars/pl/lot/0-47284193",
+    "image_urls": [
+      "https://vis.iaai.com/resizer?imageKeys=47284193~SID~I1&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47284193~SID~I2&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47284193~SID~I3&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47284193~SID~I4&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47284193~SID~I5&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47284193~SID~I6&width=800&height=600"
+    ]
+  },
+  {
+    "id": "copart_76208746",
+    "found_at": "2026-12-04 16:40 UTC",
+    "source": "Copart",
+    "lot_id": "76208746",
+    "vin": "2C3CDZAG0KH******",
+    "title": "2019 DODGE CHALLENGER SXT  ",
+    "color": "Plum Crazy Purple",
+    "color_approved": true,
+    "is_modified": false,
+    "modifications": "Brak (seria)",
+    "damage_assessment": "The vehicle is in Plum Crazy Purple with no visible structural or heavy front-end damage from this angle. Airbags appear intact with normal stance and panel alignment.",
+    "url": "https://www.copart.com/lot/76208746",
+    "price_check_url": "https://bid.cars/pl/lot/1-76208746",
+    "image_urls": [
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/lpp/1226/1541631203d94e91bb86528475cbf7ff_ful.jpg"
+    ]
+  },
+  {
     "id": "iaai_47246406",
     "found_at": "2026-12-03 09:46 UTC",
     "source": "IAAI",
