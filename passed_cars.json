@@ -1,5 +1,28 @@
 [
   {
+    "id": "copart_79979786",
+    "found_at": "2026-12-06 16:46 UTC",
+    "source": "Copart",
+    "lot_id": "79979786",
+    "vin": "2C3CDZAG9LH******",
+    "title": "2020 DODGE CHALLENGER SXT",
+    "color": "Pitch Black",
+    "color_approved": true,
+    "is_modified": false,
+    "modifications": "Brak (seria)",
+    "damage_assessment": "The vehicle sustains rear and right-rear quarter panel damage with localized sheet metal deformation. Airbags are intact and front/side structures remain unaffected, making it a straightforward, repairable salvage project.",
+    "url": "https://www.copart.com/lot/79979786",
+    "price_check_url": "https://bid.cars/pl/lot/1-79979786",
+    "image_urls": [
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/1bf0c045f7794ba0824c86cb577d63b6_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/6576e138d616476cad31afe70be1e9d7_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/7c8e0565db204e8cb7b5e4811558fc6e_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/20cb3171456f4d7b88b0624a5b80c530_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/008fa258759948f09ee7e804af52c570_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/07323c0dd75a4366a6f40900a713caf5_ful.jpg"
+    ]
+  },
+  {
     "id": "iaai_47257948",
     "found_at": "2026-12-05 16:47 UTC",
     "source": "IAAI",
