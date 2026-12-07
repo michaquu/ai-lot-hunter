@@ -1,5 +1,28 @@
 [
   {
+    "id": "copart_78783096",
+    "found_at": "2026-12-07 21:19 UTC",
+    "source": "Copart",
+    "lot_id": "78783096",
+    "vin": "2C3CDZJG4LH******",
+    "title": "2020 DODGE CHALLENGER GT",
+    "color": "Hellraisin / Plum Crazy (Purple/Burgundy)",
+    "color_approved": true,
+    "is_modified": false,
+    "modifications": "Brak (seria)",
+    "damage_assessment": "The vehicle has moderate body damage to the front end and left front fender, but airbags are intact and there is no severe frame or engine distortion. It represents a straightforward, repairable bolt-on damage project in an approved color.",
+    "url": "https://www.copart.com/lot/78783096",
+    "price_check_url": "https://bid.cars/pl/lot/1-78783096",
+    "image_urls": [
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/356648b9997d49e985f72af336152623_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/0dcb1ae002ab4a09a6f3d5428708c5a3_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/2909a70e0cd240298e20b5250ce0da26_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/627581eb9897432787d25728755b06a9_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/d3a0b4eefb2e4776b4d69d199869c579_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/3b965ae26d174e7bbc40426c888d41e4_ful.jpg"
+    ]
+  },
+  {
     "id": "copart_79979786",
     "found_at": "2026-12-06 16:46 UTC",
     "source": "Copart",
