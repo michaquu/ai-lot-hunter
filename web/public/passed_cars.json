@@ -1,5 +1,97 @@
 [
   {
+    "id": "iaai_47304463",
+    "found_at": "2026-12-09 23:03 UTC",
+    "source": "IAAI",
+    "lot_id": "47304463",
+    "vin": "2C3CDZKG3PH******",
+    "title": "2023 DODGE CHALLENGER GT AWD",
+    "color": "Pitch Black",
+    "color_approved": true,
+    "is_modified": false,
+    "modifications": "Brak (seria)",
+    "damage_assessment": "The vehicle has moderate side body damage concentrated on the rear quarter panel and door, with intact airbags and no structural frame or engine damage, making it a great repairable project car.",
+    "url": "https://www.iaai.com/VehicleDetail/47304463~US",
+    "price_check_url": "https://bid.cars/pl/lot/0-47304463",
+    "image_urls": [
+      "https://vis.iaai.com/resizer?imageKeys=47304463~SID~I1&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47304463~SID~I2&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47304463~SID~I3&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47304463~SID~I4&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47304463~SID~I5&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47304463~SID~I6&width=800&height=600"
+    ]
+  },
+  {
+    "id": "copart_80439456",
+    "found_at": "2026-12-09 23:02 UTC",
+    "source": "Copart",
+    "lot_id": "80439456",
+    "vin": "2C3CDZJG0LH******",
+    "title": "2020 DODGE CHALLENGER GT",
+    "color": "Hellraisin / Octane Red",
+    "color_approved": true,
+    "is_modified": true,
+    "modifications": "Shaker hood style conversion / scoop",
+    "damage_assessment": "The vehicle sustains moderate front bumper and rear quarter panel damage along with a Shaker hood modification. Airbags are intact and damage is strictly cosmetic/bolt-on, making it a viable repairable project car.",
+    "url": "https://www.copart.com/lot/80439456",
+    "price_check_url": "https://bid.cars/pl/lot/1-80439456",
+    "image_urls": [
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/18c3abb19e904b40b8c4138d4ee8a9f2_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/f1fbb07f597148d0b7e2bab704c302e5_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/482c092c6a7c48fe9740201d84e8a294_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/a97b2437889b4498a16fe508c3658b5b_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/5d44ed2f46654343bb7d5cc1f77a6c1c_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/d60fa1d26ed04d4199a1dfc6ad8efa08_ful.jpg"
+    ]
+  },
+  {
+    "id": "copart_80507706",
+    "found_at": "2026-12-09 23:01 UTC",
+    "source": "Copart",
+    "lot_id": "80507706",
+    "vin": "2C3CDZAG1LH******",
+    "title": "2020 DODGE CHALLENGER SXT",
+    "color": "Pitch Black",
+    "color_approved": true,
+    "is_modified": false,
+    "modifications": "Brak (seria)",
+    "damage_assessment": "The vehicle has a black exterior paint color matching the target criteria and shows no deployed airbags or severe structural frame damage. The rear trunk and bumper area are heavily damaged from a rear-end collision, but this represents standard repairable body damage.",
+    "url": "https://www.copart.com/lot/80507706",
+    "price_check_url": "https://bid.cars/pl/lot/1-80507706",
+    "image_urls": [
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/a6ebeb4f0c7f4fa0976ca20d980771e7_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/767a287751e6464eb1e77a1c8d9042f7_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/c9385c268e604ac2b10968d0d0f0cd6c_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/af2280e64c1f40528c27c398ade8565b_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/f22a3b72cf754398b0c444b3d973c8fe_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/bd5727a8bd0244ceb8e6db6deeeaa488_ful.jpg"
+    ]
+  },
+  {
+    "id": "copart_80707456",
+    "found_at": "2026-12-09 23:01 UTC",
+    "source": "Copart",
+    "lot_id": "80707456",
+    "vin": "2C3CDZAG0LH******",
+    "title": "2020 DODGE CHALLENGER SXT",
+    "color": "Plum Crazy Purple",
+    "color_approved": true,
+    "is_modified": false,
+    "modifications": "Brak (seria)",
+    "damage_assessment": "The vehicle has front-end damage with the plastic bumper cover removed, exposing normal inner components and crash bar. The left front fender is dented, but structural members and airbags are intact, making it a viable repairable project car.",
+    "url": "https://www.copart.com/lot/80707456",
+    "price_check_url": "https://bid.cars/pl/lot/1-80707456",
+    "image_urls": [
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/0fb0c5b069d8469baa68eef7933f7f91_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/2aa75f8ed21e48b5ba0a8a009fcfa234_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/2e3f16580be34700a3e11337a77b9261_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/1ae167f95f284db5bb535cbbf00968ce_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/4ee0526719c846c2a30e42e7f3b492ba_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/f6fc17dda2c54612a2a0917dba26186c_ful.jpg"
+    ]
+  },
+  {
     "id": "iaai_47158076",
     "found_at": "2026-12-08 20:12 UTC",
     "source": "IAAI",
