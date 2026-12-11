@@ -1,5 +1,28 @@
 [
   {
+    "id": "copart_81292576",
+    "found_at": "2026-12-11 01:01 UTC",
+    "source": "Copart",
+    "lot_id": "81292576",
+    "vin": "2C3CDZAG3MH******",
+    "title": "2021 DODGE CHALLENGER",
+    "color": "Pitch Black",
+    "color_approved": true,
+    "is_modified": false,
+    "modifications": "Brak (seria)",
+    "damage_assessment": "The vehicle has front-end damage with the front bumper cover and right fender missing/damaged, exposing standard components. Airbags are intact and structural rails appear unaffected.",
+    "url": "https://www.copart.com/lot/81292576",
+    "price_check_url": "https://bid.cars/pl/lot/1-81292576",
+    "image_urls": [
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0825/de64a2c0eff24727954ca2dcdf23f47c_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0825/65839d2f5dff46e8b9aeb05e2f22e99c_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0825/0b9ee8fadb8141a796a4fdb13f562312_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0825/7812e01bf93f42a28478e501fd11babb_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0825/3dbb83ae69f4429681148f6257d9b7e3_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/0825/e8407c8304514fafa88c81eb7e2c12e9_ful.jpg"
+    ]
+  },
+  {
     "id": "iaai_47304463",
     "found_at": "2026-12-09 23:03 UTC",
     "source": "IAAI",
