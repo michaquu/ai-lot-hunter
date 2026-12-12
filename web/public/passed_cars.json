@@ -1,5 +1,51 @@
 [
   {
+    "id": "iaai_47308191",
+    "found_at": "2026-12-12 01:05 UTC",
+    "source": "IAAI",
+    "lot_id": "47308191",
+    "vin": "2C3CDZJG0KH******",
+    "title": "2019 DODGE CHALLENGER GT",
+    "color": "Pitch Black",
+    "color_approved": true,
+    "is_modified": false,
+    "modifications": "Brak (seria)",
+    "damage_assessment": "Front corner collision damaging the front bumper cover, grille, and front fender. Airbags are intact and structural components/wheels are unaffected.",
+    "url": "https://www.iaai.com/VehicleDetail/47308191~US",
+    "price_check_url": "https://bid.cars/pl/lot/0-47308191",
+    "image_urls": [
+      "https://vis.iaai.com/resizer?imageKeys=47308191~SID~I1&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47308191~SID~I2&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47308191~SID~I3&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47308191~SID~I4&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47308191~SID~I5&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47308191~SID~I6&width=800&height=600"
+    ]
+  },
+  {
+    "id": "copart_80475776",
+    "found_at": "2026-12-12 01:05 UTC",
+    "source": "Copart",
+    "lot_id": "80475776",
+    "vin": "2C3CDZAG9PH******",
+    "title": "2023 DODGE CHALLENGER SXT",
+    "color": "Pitch Black",
+    "color_approved": true,
+    "is_modified": false,
+    "modifications": "Brak (seria)",
+    "damage_assessment": "The vehicle has side and front-right damage with a detached/damaged front wheel assembly, but no structural frame crush or deployed airbags are visible, making it a viable repairable salvage project.",
+    "url": "https://www.copart.com/lot/80475776",
+    "price_check_url": "https://bid.cars/pl/lot/1-80475776",
+    "image_urls": [
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/0e495874b85a47f58d0ccf0d61286a98_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/d553a7847276494baf29e46e0c15b486_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/21387fac851e445bb2b00c9f51481d9c_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/6302c23d69864be39430dab644f76699_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/0bd1fc886093405eb715fda424205d94_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/91781074d491491681a7c50f3590aad8_ful.jpg"
+    ]
+  },
+  {
     "id": "copart_81292576",
     "found_at": "2026-12-11 01:01 UTC",
     "source": "Copart",
