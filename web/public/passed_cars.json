@@ -1,5 +1,74 @@
 [
   {
+    "id": "iaai_47184047",
+    "found_at": "2026-12-12 23:40 UTC",
+    "source": "IAAI",
+    "lot_id": "47184047",
+    "vin": "2C3CDZAG8MH******",
+    "title": "2021 DODGE CHALLENGER SXT",
+    "color": "Pitch Black",
+    "color_approved": true,
+    "is_modified": false,
+    "modifications": "Brak (seria)",
+    "damage_assessment": "The vehicle has front-end collision damage involving the front bumper cover, hood, and radiator support, but airbags remain intact and frame rails appear structurally sound making it a repairable project.",
+    "url": "https://www.iaai.com/VehicleDetail/47184047~US",
+    "price_check_url": "https://bid.cars/pl/lot/0-47184047",
+    "image_urls": [
+      "https://vis.iaai.com/resizer?imageKeys=47184047~SID~I1&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47184047~SID~I2&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47184047~SID~I3&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47184047~SID~I4&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47184047~SID~I5&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47184047~SID~I6&width=800&height=600"
+    ]
+  },
+  {
+    "id": "iaai_47274182",
+    "found_at": "2026-12-12 23:39 UTC",
+    "source": "IAAI",
+    "lot_id": "47274182",
+    "vin": "2C3CDZKG8NH******",
+    "title": "2022 DODGE CHALLENGER GT AWD",
+    "color": "Pitch Black",
+    "color_approved": true,
+    "is_modified": false,
+    "modifications": "Brak (seria)",
+    "damage_assessment": "The vehicle has rear-end damage localized to the rear passenger quarter panel and bumper area, with no deployed airbags and no structural frame or engine damage visible, making it a standard repairable project car.",
+    "url": "https://www.iaai.com/VehicleDetail/47274182~US",
+    "price_check_url": "https://bid.cars/pl/lot/0-47274182",
+    "image_urls": [
+      "https://vis.iaai.com/resizer?imageKeys=47274182~SID~I1&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47274182~SID~I2&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47274182~SID~I3&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47274182~SID~I4&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47274182~SID~I5&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47274182~SID~I6&width=800&height=600"
+    ]
+  },
+  {
+    "id": "iaai_47349563",
+    "found_at": "2026-12-12 23:39 UTC",
+    "source": "IAAI",
+    "lot_id": "47349563",
+    "vin": "2C3CDZJG3PH******",
+    "title": "2023 DODGE CHALLENGER GT",
+    "color": "Pitch Black",
+    "color_approved": true,
+    "is_modified": false,
+    "modifications": "Brak (seria)",
+    "damage_assessment": "The vehicle has front-end damage with the plastic bumper cover removed, exposing an intact and undamaged metal reinforcement bar and radiator support. Airbags are completely intact and un-deployed, making this a straightforward and clean bolt-on repair project.",
+    "url": "https://www.iaai.com/VehicleDetail/47349563~US",
+    "price_check_url": "https://bid.cars/pl/lot/0-47349563",
+    "image_urls": [
+      "https://vis.iaai.com/resizer?imageKeys=47349563~SID~I1&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47349563~SID~I2&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47349563~SID~I3&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47349563~SID~I4&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47349563~SID~I5&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47349563~SID~I6&width=800&height=600"
+    ]
+  },
+  {
     "id": "iaai_47308191",
     "found_at": "2026-12-12 01:05 UTC",
     "source": "IAAI",
