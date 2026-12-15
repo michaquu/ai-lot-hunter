@@ -1,5 +1,28 @@
 [
   {
+    "id": "copart_81196036",
+    "found_at": "2026-12-15 04:24 UTC",
+    "source": "Copart",
+    "lot_id": "81196036",
+    "vin": "2C3CDZKG4NH******",
+    "title": "2022 DODGE CHALLENGER GT",
+    "color": "Pitch Black",
+    "color_approved": true,
+    "is_modified": true,
+    "modifications": "Aftermarket spoiler, window tint, custom bumper splitters with red accent stripes",
+    "damage_assessment": "Moderate front-end and right front suspension/fender damage with the bumper and wheel removed. The structure appears intact and repairable without major frame or engine damage.",
+    "url": "https://www.copart.com/lot/81196036",
+    "price_check_url": "https://bid.cars/pl/lot/1-81196036",
+    "image_urls": [
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/6bb99de4e97e4ab6a9e99ce03403283c_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/7becbf1d1f274bf5af1ce534eb2e4008_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/290c365ad80a47b18510ab71a914b738_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/d51e41fddce04a50b276ccb2b35e86c8_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/70e7af6f42f84213abc38fe812748a3d_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/876740c3ebaa49398c1d99a134a6f74a_ful.jpg"
+    ]
+  },
+  {
     "id": "iaai_47184047",
     "found_at": "2026-12-12 23:40 UTC",
     "source": "IAAI",
