@@ -1,5 +1,28 @@
 [
   {
+    "id": "copart_81078206",
+    "found_at": "2026-12-16 03:25 UTC",
+    "source": "Copart",
+    "lot_id": "81078206",
+    "vin": "2C3CDZAG3PH******",
+    "title": "2023 DODGE CHALLENGER SXT",
+    "color": "Granite Gray",
+    "color_approved": true,
+    "is_modified": true,
+    "modifications": "Dual-snorkel Hellcat style hood conversion, aftermarket rear spoiler",
+    "damage_assessment": "The vehicle has front-end damage with missing front bumper cover, passenger fender, and slight front-right suspension/wheel articulation, but the core structure, radiator support, and frame rails appear intact and repairable without deployed airbags.",
+    "url": "https://www.copart.com/lot/81078206",
+    "price_check_url": "https://bid.cars/pl/lot/1-81078206",
+    "image_urls": [
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/b7b1c23dcc8c4a598dcfb70a614d8482_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/616dd97182fd410cb8849d54f5bf92b0_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/b77547efc2a6403a99308b6cd977986c_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/26a54fe99aac4827b92c31e41e720ca3_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/1464d62d6a1540e8abb073fcef2c5242_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/d110ed16869f45b78055c571db6aef38_ful.jpg"
+    ]
+  },
+  {
     "id": "copart_81196036",
     "found_at": "2026-12-15 04:24 UTC",
     "source": "Copart",
