@@ -1,5 +1,28 @@
 [
   {
+    "id": "copart_80665786",
+    "found_at": "2026-12-16 18:37 UTC",
+    "source": "Copart",
+    "lot_id": "80665786",
+    "vin": "2C3CDZJG6NH******",
+    "title": "2022 DODGE CHALLENGER GT",
+    "color": "Pitch Black",
+    "color_approved": true,
+    "is_modified": false,
+    "modifications": "Brak (seria)",
+    "damage_assessment": "The vehicle has front-end collision damage involving a crushed hood and damaged front bumper support, but structural frame rails and cooling components appear repairable with standard bolt-on parts. No airbags are deployed, and the exterior color meets the approved criteria.",
+    "url": "https://www.copart.com/lot/80665786",
+    "price_check_url": "https://bid.cars/pl/lot/1-80665786",
+    "image_urls": [
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/7f33cb7520084d5f81df72a8c33fae22_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/2ce32256c3074ead91f04b776a45ea3d_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/2ce83d9bcd4148f5b2d4a43316de1493_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/847b339f5f2f4f1395661105d1e137f1_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/cf591476b0ab40019e57d29ddbdefee1_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/078c7ef2fa1441c78773f452428d7410_ful.jpg"
+    ]
+  },
+  {
     "id": "copart_81078206",
     "found_at": "2026-12-16 03:25 UTC",
     "source": "Copart",
