@@ -1,5 +1,28 @@
 [
   {
+    "id": "copart_81467976",
+    "found_at": "2026-12-17 14:50 UTC",
+    "source": "Copart",
+    "lot_id": "81467976",
+    "vin": "2C3CDZKG6NH******",
+    "title": "2022 DODGE CHALLENGER GT",
+    "color": "Granite Gray",
+    "color_approved": true,
+    "is_modified": false,
+    "modifications": "Brak (seria)",
+    "damage_assessment": "The vehicle has moderate front-end damage affecting the hood, front bumper, grille, and upper radiator support. Airbags are intact and there is no catastrophic structural or engine block crush.",
+    "url": "https://www.copart.com/lot/81467976",
+    "price_check_url": "https://bid.cars/pl/lot/1-81467976",
+    "image_urls": [
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/c719131dbd0644d4b9f1a5d608587028_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/b900214a4ccd4352af2781d109d26e6c_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/d5ea1af246c64aa7ab3ca145ad325cd5_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/3acba1f0425146be98a4bfb0eb5efb54_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/bff246ec3d0647ad970530c61dc8fbdc_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/898d3ffbed094eb9a2ca756f81a95406_ful.jpg"
+    ]
+  },
+  {
     "id": "copart_80665786",
     "found_at": "2026-12-16 18:37 UTC",
     "source": "Copart",
