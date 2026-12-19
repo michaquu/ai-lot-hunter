@@ -1,5 +1,28 @@
 [
   {
+    "id": "iaai_47415204",
+    "found_at": "2026-12-19 13:48 UTC",
+    "source": "IAAI",
+    "lot_id": "47415204",
+    "vin": "2C3CDZAG3PH******",
+    "title": "2023 DODGE CHALLENGER SXT",
+    "color": "F8Green / Army Green",
+    "color_approved": false,
+    "is_modified": true,
+    "modifications": "Aftermarket dual-snorkel hood",
+    "damage_assessment": "The vehicle has minor front grille and fascia damage with no deployment of airbags and no structural frame damage. It passes due to visible aftermarket modifications (dual-snorkel hood).",
+    "url": "https://www.iaai.com/VehicleDetail/47415204~US",
+    "price_check_url": "https://bid.cars/pl/lot/0-47415204",
+    "image_urls": [
+      "https://vis.iaai.com/resizer?imageKeys=47415204~SID~I1&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47415204~SID~I2&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47415204~SID~I3&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47415204~SID~I4&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47415204~SID~I5&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47415204~SID~I6&width=800&height=600"
+    ]
+  },
+  {
     "id": "iaai_47298219",
     "found_at": "2026-12-18 14:45 UTC",
     "source": "IAAI",
