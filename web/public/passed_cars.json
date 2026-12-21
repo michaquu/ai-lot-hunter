@@ -1,5 +1,28 @@
 [
   {
+    "id": "copart_81170296",
+    "found_at": "2026-12-21 17:32 UTC",
+    "source": "Copart",
+    "lot_id": "81170296",
+    "vin": "2C3CDZJG4NH******",
+    "title": "2022 DODGE CHALLENGER GT",
+    "color": "Granite Gray",
+    "color_approved": true,
+    "is_modified": false,
+    "modifications": "Brak (seria)",
+    "damage_assessment": "The vehicle has minor rear-end damage with a dented trunk lid and missing rear fascia, while airbags remain intact and structural integrity is uncompromised.",
+    "url": "https://www.copart.com/lot/81170296",
+    "price_check_url": "https://bid.cars/pl/lot/1-81170296",
+    "image_urls": [
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/9c386838fc854222a9001a874b5ba3e3_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/57c2d083783c4f79887f925792fd197f_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/66cf84a08d3a464ba06419334fe4e9e3_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/e7cf43a612bb40768a61c64f0ace7e2a_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/6e66e5810e1e47a1aceaf566cdaad56d_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/2c167ead38ff4408a8d0c0750e7de925_ful.jpg"
+    ]
+  },
+  {
     "id": "iaai_47415204",
     "found_at": "2026-12-19 13:48 UTC",
     "source": "IAAI",
