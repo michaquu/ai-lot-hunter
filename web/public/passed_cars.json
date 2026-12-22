@@ -1,5 +1,46 @@
 [
   {
+    "id": "copart_81613446",
+    "found_at": "2026-12-22 15:32 UTC",
+    "source": "Copart",
+    "lot_id": "81613446",
+    "vin": "2C3CDZAG2MH******",
+    "title": "2021 DODGE CHALLENGER SXT",
+    "color": "Granite Crystal Metallic",
+    "color_approved": true,
+    "is_modified": false,
+    "modifications": "Brak (seria)",
+    "damage_assessment": "The vehicle has front-right corner and hood damage, with no deployed airbags visible. The structure remains intact and it is a standard repairable bolt-on parts project.",
+    "url": "https://www.copart.com/lot/81613446",
+    "price_check_url": "https://bid.cars/pl/lot/1-81613446",
+    "image_urls": [
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/8fe63cb36ddb4612822cdd48ba838fbb_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/544bc069ddf64582904f841c9491999e_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/6ee86c906c3342a8ae0718b0ba3b938c_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/8229aae4761b42deac78f457d0925afd_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/08a1bd86813d4171acc7ca8567d8c0c8_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/05188675a3804c4e8902c2e6a4aaed57_ful.jpg"
+    ]
+  },
+  {
+    "id": "copart_81879086",
+    "found_at": "2026-12-22 15:31 UTC",
+    "source": "Copart",
+    "lot_id": "81879086",
+    "vin": "2C3CDZAGXKH******",
+    "title": "2019 DODGE CHALLENGER SXT  ",
+    "color": "Destroyer Gray / Smoke Show",
+    "color_approved": true,
+    "is_modified": false,
+    "modifications": "Brak (seria)",
+    "damage_assessment": "The vehicle has side impact damage affecting the front fender, driver door, and rear quarter panel. Airbags are not deployed, and the main structure appears intact making it a standard repairable salvage project.",
+    "url": "https://www.copart.com/lot/81879086",
+    "price_check_url": "https://bid.cars/pl/lot/1-81879086",
+    "image_urls": [
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/lpp/1226/006e4203c0474d159288a56f0dd47803_ful.jpg"
+    ]
+  },
+  {
     "id": "copart_81170296",
     "found_at": "2026-12-21 17:32 UTC",
     "source": "Copart",
