@@ -1,5 +1,28 @@
 [
   {
+    "id": "copart_82666566",
+    "found_at": "2026-12-23 15:28 UTC",
+    "source": "Copart",
+    "lot_id": "82666566",
+    "vin": "2C3CDZJG3MH******",
+    "title": "2021 DODGE CHALLENGER GT",
+    "color": "Granite Gray",
+    "color_approved": true,
+    "is_modified": false,
+    "modifications": "Brak (seria)",
+    "damage_assessment": "The vehicle has front-end disassembly with missing bumper cover and fenders, exposing the radiator support and crash bar which are intact and undamaged. Airbags are not deployed, making this a clean and straightforward repairable project.",
+    "url": "https://www.copart.com/lot/82666566",
+    "price_check_url": "https://bid.cars/pl/lot/1-82666566",
+    "image_urls": [
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/016164f29f4f42d3929775c6d4ba4c22_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/5631854af4c34ad58275ea49a7760711_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/5cf0fa1681124ff0a79169d7899f8119_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/ed90a8df6d4a4362a7546b0b8405a316_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/65e0cdbe2c9745b18869e2fddfc099f5_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/57ae933afb204854a25ccda1192e2661_ful.jpg"
+    ]
+  },
+  {
     "id": "copart_81613446",
     "found_at": "2026-12-22 15:32 UTC",
     "source": "Copart",
