@@ -1,5 +1,28 @@
 [
   {
+    "id": "copart_82242366",
+    "found_at": "2026-12-25 15:26 UTC",
+    "source": "Copart",
+    "lot_id": "82242366",
+    "vin": "2C3CDZJG9PH******",
+    "title": "2023 DODGE CHALLENGER GT",
+    "color": "Granite Gray",
+    "color_approved": true,
+    "is_modified": false,
+    "modifications": "Brak (seria)",
+    "damage_assessment": "The vehicle has front-end damage with missing bumper components and a dented hood/fender, but no structural chassis distortion or deployed airbags, making it a standard repairable project.",
+    "url": "https://www.copart.com/lot/82242366",
+    "price_check_url": "https://bid.cars/pl/lot/1-82242366",
+    "image_urls": [
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/864b2ec1690a473c86adaf672dc79574_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/7744ddfb83054236882a1c9eaeab6489_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/daa8c9182b16447aba16a363645fb70a_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/49bfe5d6aa2646b6b5146aa276fc8cb4_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/8adcb252c58147b4974a2d74b3bd5ca9_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/07af6920e5d14222bb5b5c850c2ed91e_ful.jpg"
+    ]
+  },
+  {
     "id": "iaai_47420804",
     "found_at": "2026-12-24 15:24 UTC",
     "source": "IAAI",
