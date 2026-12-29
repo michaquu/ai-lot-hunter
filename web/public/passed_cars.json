@@ -1,5 +1,41 @@
 [
   {
+    "id": "copart_83126466",
+    "found_at": "2026-12-29 16:12 UTC",
+    "source": "Copart",
+    "lot_id": "83126466",
+    "vin": "2C3CDZAG8MH******",
+    "title": "2021 DODGE CHALLENGER SXT  ",
+    "color": "Pitch Black",
+    "color_approved": true,
+    "is_modified": false,
+    "modifications": "Brak (seria)",
+    "damage_assessment": "The vehicle is painted in Pitch Black which is an approved color. Damage is limited to the side body panel and door, with no visible airbag deployment or severe structural deformation.",
+    "url": "https://www.copart.com/lot/83126466",
+    "price_check_url": "https://bid.cars/pl/lot/1-83126466",
+    "image_urls": [
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/lpp/1226/cbead55963fc4a97a80c8be5e9bfe282_ful.jpg"
+    ]
+  },
+  {
+    "id": "copart_83147446",
+    "found_at": "2026-12-29 16:11 UTC",
+    "source": "Copart",
+    "lot_id": "83147446",
+    "vin": "2C3CDZAG4PH******",
+    "title": "2023 DODGE CHALLENGER SXT  ",
+    "color": "Pitch Black",
+    "color_approved": true,
+    "is_modified": false,
+    "modifications": "Brak (seria)",
+    "damage_assessment": "The vehicle has moderate front-end damage affecting the hood, front right fender, and bumper components, but the structure remains intact with no visible deployed airbags, making it a standard repairable salvage project.",
+    "url": "https://www.copart.com/lot/83147446",
+    "price_check_url": "https://bid.cars/pl/lot/1-83147446",
+    "image_urls": [
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/lpp/1226/9ae5f9675a6f4785b6bc1898e6c21953_ful.jpg"
+    ]
+  },
+  {
     "id": "copart_82242366",
     "found_at": "2026-12-25 15:26 UTC",
     "source": "Copart",
