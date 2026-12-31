@@ -1,5 +1,74 @@
 [
   {
+    "id": "iaai_47476294",
+    "found_at": "2026-12-31 16:03 UTC",
+    "source": "IAAI",
+    "lot_id": "47476294",
+    "vin": "2C3CDZGG3NH******",
+    "title": "2022 DODGE CHALLENGER SXT AWD",
+    "color": "Granite Gray",
+    "color_approved": true,
+    "is_modified": false,
+    "modifications": "Brak (seria)",
+    "damage_assessment": "The vehicle has rear-end damage with the bumper cover and trunk lid removed, exposing the undamaged bumper reinforcement bar and rear structure. Airbags are intact and un-deployed, making this a straightforward, repairable bolt-on salvage project.",
+    "url": "https://www.iaai.com/VehicleDetail/47476294~US",
+    "price_check_url": "https://bid.cars/pl/lot/0-47476294",
+    "image_urls": [
+      "https://vis.iaai.com/resizer?imageKeys=47476294~SID~I1&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47476294~SID~I2&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47476294~SID~I3&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47476294~SID~I4&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47476294~SID~I5&width=800&height=600",
+      "https://vis.iaai.com/resizer?imageKeys=47476294~SID~I6&width=800&height=600"
+    ]
+  },
+  {
+    "id": "copart_82874156",
+    "found_at": "2026-12-31 16:02 UTC",
+    "source": "Copart",
+    "lot_id": "82874156",
+    "vin": "2C3CDZAG1KH******",
+    "title": "2019 DODGE CHALLENGER SXT",
+    "color": "Red / Burgundy",
+    "color_approved": false,
+    "is_modified": true,
+    "modifications": "Dual snorkel hood",
+    "damage_assessment": "The vehicle has minor body damage to the front bumper and side fender/door area, but no structural crush or deployed airbags. However, it is rejected because the paint color is red (not black, gray, or purple) and the only modification is a dual-snorkel hood replacement, which does not satisfy the required criteria for color or extensive custom modifications.",
+    "url": "https://www.copart.com/lot/82874156",
+    "price_check_url": "https://bid.cars/pl/lot/1-82874156",
+    "image_urls": [
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/10d704e2cad9484bb887e596f6421ad5_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/237e886bb48048da832cccd6fbccfbb5_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/e593af25e0f247b0af4c3c823c8bdd16_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/bb6811d6ee3c4ad490ea70a8e36cc18d_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/65163b597e824047893bbffff3c95565_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/7b3ac1563eb945848c52c955fa2ec4b2_ful.jpg"
+    ]
+  },
+  {
+    "id": "copart_83431796",
+    "found_at": "2026-12-31 15:57 UTC",
+    "source": "Copart",
+    "lot_id": "83431796",
+    "vin": "2C3CDZJG0KH******",
+    "title": "2019 DODGE CHALLENGER GT",
+    "color": "Granite Gray",
+    "color_approved": true,
+    "is_modified": false,
+    "modifications": "Brak (seria)",
+    "damage_assessment": "The vehicle has front-end damage with a bent hood and missing bumper cover exposing the radiator support, but structural frame rails and cooling package appear intact without major displacement. Airbags are not deployed, and the gray paint color meets the criteria.",
+    "url": "https://www.copart.com/lot/83431796",
+    "price_check_url": "https://bid.cars/pl/lot/1-83431796",
+    "image_urls": [
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/40a58a3cf6b14f7f8936570cde2052e0_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/c7e901646fd54205aa2113f39f0ec6cc_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/6529435ffcba433c91296062479b9404_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/4824913b4d60474186c694ee537ed785_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/ecf029230c8441e68454cc7b873f6628_ful.jpg",
+      "https://cs.copart.com/v1/AUTH_svc.pdoc00001/ids-c-prod-lpp/1226/14808cbce70d43579772e75d7e0a447d_ful.jpg"
+    ]
+  },
+  {
     "id": "iaai_47469374",
     "found_at": "2026-12-30 16:09 UTC",
     "source": "IAAI",
